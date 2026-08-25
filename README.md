@@ -12,7 +12,7 @@ Base App mini app for **loma555** (Next.js + wagmi + Farcaster Mini App SDK).
 | Builder calldata suffix | `0x62635f77653879306c346e0b0080218021802180218021802180218021` |
 
 All onchain settings: `lib/contracts/gruzgame05Onchain.ts`
-
+zc
 ## Run
 
 ```bash
