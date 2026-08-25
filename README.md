@@ -14,7 +14,7 @@ Base App mini app for **loma555** (Next.js + wagmi + Farcaster Mini App SDK).
 All onchain settings: `lib/contracts/gruzgame05Onchain.ts`
 
 ## Run
-
+zzz
 ```bash
 npm install
 npm run dev
